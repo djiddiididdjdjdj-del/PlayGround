@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <rect width="512" height="512" rx="112" fill="#101114"/>
+  <circle cx="256" cy="256" r="178" fill="#1b1c20" stroke="#e5b85c" stroke-width="14"/>
+  <text x="256" y="333" text-anchor="middle" fill="#e5b85c" font-family="Georgia,serif" font-size="250" font-style="italic">φ</text>
+  <circle cx="195" cy="216" r="9" fill="#f4eedf"/>
+  <circle cx="317" cy="216" r="9" fill="#f4eedf"/>
+</svg>

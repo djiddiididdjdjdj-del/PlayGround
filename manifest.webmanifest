@@ -1,0 +1,21 @@
+{
+  "name": "Philosopher Stickman: Escaping the Prison",
+  "short_name": "Philosopher Stickman",
+  "description": "Uma aventura filosófica interativa em quatro capítulos.",
+  "lang": "pt-BR",
+  "dir": "ltr",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#101114",
+  "theme_color": "#101114",
+  "icons": [
+    {
+      "src": "./icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
